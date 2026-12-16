@@ -4,7 +4,4 @@ openai==3.66.0
 opencc-python-reimplemented==0.1.7
 socksio==1.0.0
 pillow==13.0.0
-funasr
-modelscope
-torch
-torchaudio
+requests
