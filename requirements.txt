@@ -6,5 +6,3 @@ socksio==1.0.0
 pillow==13.0.0
 funasr
 modelscope
-torch
-torchaudio
