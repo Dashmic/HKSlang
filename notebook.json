@@ -1,0 +1,42 @@
+[
+  {
+    "entry": "阿记阿做",
+    "term": "阿记阿做",
+    "jyutping": "aa3 gei3 aa3 zou6",
+    "meaning": "1. 形容某人做事不认真，马虎。2. 形容某人做事随便，没有计划。",
+    "example": "佢做嘢真係阿记阿做，成日出错。",
+    "translation": "他做事真的是马虎，常常出错。",
+    "pinned": false,
+    "starred": false
+  },
+  {
+    "entry": "好天收埋落雨柴 (hóu tīn sāu màaih lohk yùh chàaih)",
+    "term": "好天收埋落雨柴",
+    "jyutping": "hóu tīn sāu màaih lohk yùh chàaih",
+    "meaning": "在好天气时为雨天做准备",
+    "example": "好天收埋落雨柴，唔好等到落雨先嚟搵柴。",
+    "translation": "好天气时收集柴火，不要等到下雨才来找柴。"
+  },
+  {
+    "entry": "搞掂 (gáau dihm)",
+    "term": "搞掂",
+    "jyutping": "gaau2 dim6",
+    "meaning": "搞定、处理好。加「咗」表示已经完成；不是只表示开始处理。",
+    "meaning_en": "To get something done or sorted out. Adding 咗 means it has already been completed.",
+    "example": "份報告我搞掂咗喇！",
+    "translation": "报告我已经搞定了！",
+    "example_en": "I’ve finished the report!",
+    "saved_at": "2026-12-10T17:42:29.918436+00:00"
+  },
+  {
+    "entry": "傾偈 (kīng gái)",
+    "term": "傾偈",
+    "jyutping": "king1 gai2",
+    "meaning": "聊天，语气比「討論」随意。",
+    "meaning_en": "To chat. It is more informal than 討論 (‘to discuss’).",
+    "example": "我哋落樓下傾吓偈。",
+    "translation": "我们去楼下聊会儿。",
+    "example_en": "Let’s go downstairs for a chat.",
+    "saved_at": "2026-12-10T17:42:36.632277+00:00"
+  }
+]

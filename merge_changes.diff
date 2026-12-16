@@ -1,0 +1,20 @@
+--- Notebook_Update/app.py
++++ HKSlang_Team_Latest/app.py
+@@ -605,7 +605,16 @@
+     st.stop()
+ 
+ df_dict = load_dictionary()
+-query = st.text_input("q", placeholder=t("输入粤语词或句子"), label_visibility="collapsed").strip()
++input_mode = st.radio(
++    t("输入方式"), ["text", "image"],
++    format_func={"text": t("文字输入"), "image": t("图片识别")}.get,
++    horizontal=True, key="image_input_mode",
++)
++if input_mode == "text":
++    query = st.text_input("q", placeholder=t("输入粤语词或句子"), label_visibility="collapsed").strip()
++else:
++    from image_input import render_image_query
++    query = render_image_query(t)
+ try:
+     saved_cards = {card["entry"]: card for card in read_cards()}
+ except (OSError, ValueError):

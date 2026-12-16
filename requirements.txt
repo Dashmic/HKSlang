@@ -1,0 +1,10 @@
+streamlit==1.68.0
+pandas==3.1.2
+openai==3.66.0
+opencc-python-reimplemented==0.1.7
+socksio==1.0.0
+pillow==13.0.0
+# Optional but recommended for voice input (Cantonese ASR)
+# funasr
+# modelscope
+# torch  (or torch-cpu for lighter install)

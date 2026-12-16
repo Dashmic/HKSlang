@@ -1,0 +1,72 @@
+"""English glosses and translations for the app's built-in learning content."""
+
+DAILY_EN = {
+    "得閒": ("To be free or have time. It can also mean ‘when you have time’.", "Let’s go for dim sum when we’re both free."),
+    "唔該": ("‘Excuse me’, ‘please’ or ‘thank you’ for a service. For a gift, people usually say 多謝 (thank you).", "Excuse me, are there any seats available here?"),
+    "埋單": ("To ask for the bill or pay it at a restaurant. Say 唔該，埋單 (‘The bill, please’) to a server.", "Could we have the bill for this table, please?"),
+    "搞掂": ("To get something done or sorted out. Adding 咗 means it has already been completed.", "I’ve finished the report!"),
+    "轉車": ("To change vehicles or transfer from one route or line to another.", "We need to change at Admiralty."),
+    "唔緊要": ("‘It’s okay’ or ‘no worries’, often in reply to an apology.", "No worries, I just got here too."),
+    "幾多錢": ("‘How much does it cost?’ 幾多 means ‘how much’ or ‘how many’.", "Excuse me, how much is this shirt?"),
+    "好耐冇見": ("‘Long time no see.’ Here, 耐 refers to a long period of time.", "Long time no see! How have you been?"),
+    "等陣": ("‘Wait a moment’. It can also mean ‘in a little while’.", "Hang on, I’m not ready yet."),
+    "多謝": ("‘Thank you’, often for a gift, a compliment or a significant favour.", "Thanks for treating me to dinner!"),
+    "走冰": ("‘No ice’. When ordering, 走 can mean leaving an ingredient out.", "A cold lemon tea with no ice, please."),
+    "邊度": ("‘Where’, including when asking where something has been put.", "Where are you now?"),
+    "唔好意思": ("‘Sorry’ for a minor inconvenience, or ‘excuse me’ to get someone’s attention.", "Sorry, I’m a little late."),
+    "搭車": ("To take a ride or use transport, typically as a passenger.", "I’m taking public transport to school today."),
+    "落單": ("To place an order. At a restaurant, it can be used to ask the server to take your order.", "Excuse me, can we order now?"),
+    "幫手": ("To help out or give someone a hand.", "Could you help carry a few things?"),
+    "早晨": ("‘Good morning’, a greeting when you see someone in the morning.", "Good morning! Have you had breakfast yet?"),
+    "幾時": ("‘When’, used to ask about either a date or a time.", "When is this assignment due?"),
+    "喺度食": ("‘Eat here’ or ‘dine in’, as opposed to ordering takeaway (外賣).", "No takeaway, thanks. I’ll eat here."),
+    "而家": ("‘Now’ in spoken Cantonese. The formal written equivalent is 現在.", "Are you free now?"),
+    "得唔得": ("‘Is that okay?’ or ‘Will that work?’", "Would moving it to six o’clock work?"),
+    "少甜": ("Less sweet than usual. Some sugar or sweetener may still be added.", "One milk tea, less sweet, please."),
+    "就嚟": ("‘About to’ or ‘very soon’. Here 嚟 is part of the expression.", "It’s about to rain. Take an umbrella."),
+    "早唞": ("‘Good night’, literally ‘rest early’. Commonly said when someone is going to bed.", "I’m off to bed. Good night!"),
+    "落車": ("To get off a vehicle. On a bus, 前面有落 is a common way to ask to get off up ahead.", "We’re getting off at the next stop."),
+    "唔使客氣": ("‘You’re welcome’ or ‘no need to thank me’. You can also say 唔使多謝.", "You’re welcome. Let’s eat together again sometime."),
+    "啱啱": ("‘Just now’ or ‘a moment ago’. It can also mean ‘just right’.", "I just handed in my assignment."),
+    "吹水": ("To chat casually, or to boast or exaggerate. The intended meaning depends on the context.", "Let’s find somewhere to chat after school."),
+    "返工": ("To go to work or start work. Here 返 refers to going to work.", "I need to get to work a bit earlier tomorrow."),
+    "平啲": ("‘A little cheaper’. 平 means ‘inexpensive’ and 啲 means ‘a little’ here.", "Could you make it a little cheaper?"),
+    "有冇": ("‘Do you have …?’ or ‘Is there …?’ 冇 means ‘not have’ or ‘there isn’t’.", "Did you bring an umbrella?"),
+    "傾偈": ("To chat. It is more informal than 討論 (‘to discuss’).", "Let’s go downstairs for a chat."),
+}
+
+# Match the original text, so an edited card will receive a fresh translation.
+NOTEBOOK_EN = {
+    "1. 形容某人做事不认真，马虎。2. 形容某人做事随便，没有计划。":
+        "Describes someone who does things carelessly or goes about a task without a plan.",
+    "佢做嘢真係阿记阿做，成日出错。": "They’re really careless with their work and keep making mistakes.",
+    "在好天气时为雨天做准备": "Prepare for a rainy day while the weather is still good.",
+    "好天收埋落雨柴，唔好等到落雨先嚟搵柴。":
+        "Store up firewood while the weather is good. Don’t wait until it rains to look for it.",
+}
+
+EXAMPLE_EN = {
+    "三": "three", "诗": "poem", "衣": "clothing", "分": "divide",
+    "九": "nine", "史": "history", "椅": "chair", "粉": "powder",
+    "四": "four", "试": "try", "意": "meaning", "训": "instruct",
+    "零": "zero", "时": "time", "疑": "doubt", "人": "person",
+    "五": "five", "市": "market", "耳": "ear", "我": "I / me",
+    "二": "two", "是": "to be", "份": "portion", "事": "matter",
+    "爸": "dad", "爬": "climb", "妈": "mum", "花": "flower",
+    "打": "hit", "他": "he", "拿": "take", "啦": "sentence particle",
+    "渣": "dregs", "叉": "fork", "沙": "sand", "也": "also",
+    "家": "home", "卡": "card", "牙": "tooth", "哈": "ha",
+    "瓜": "melon", "夸": "praise", "蛙": "frog",
+    "呀": "sentence particle", "些": "some", "柯": "branch", "乌": "crow",
+    "靴": "boot", "于": "at / in", "挨": "endure", "坳": "mountain pass",
+    "矮": "short", "欧": "Europe", "卑": "humble", "哀": "sorrow",
+    "澳": "bay", "回": "return", "居": "live",
+    "啱": "right", "晏": "late", "硬": "hard", "庵": "hermitage",
+    "根": "root", "莺": "oriole", "淹": "submerge", "烟": "smoke",
+    "英": "outstanding", "安": "peaceful", "刚": "just now", "碗": "bowl",
+    "东": "east", "香": "fragrant", "酸": "sour",
+    "鸭": "duck", "压": "press", "额": "forehead", "急": "urgent",
+    "不": "not", "北": "north", "叶": "leaf", "热": "hot",
+    "益": "benefit", "渴": "thirsty", "恶": "evil", "活": "alive",
+    "屋": "house", "脚": "foot", "月": "moon / month",
+}
