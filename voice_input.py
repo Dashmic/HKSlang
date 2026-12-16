@@ -1,26 +1,22 @@
-"""Voice input using Hugging Face Inference Providers (OpenAI-compatible)."""
+"""Voice input using OpenRouter (Whisper)."""
 import os
 import tempfile
 from openai import OpenAI
 
-def get_hf_client():
-    token = os.getenv("HF_TOKEN")
+def get_client():
+    token = os.getenv("OPENROUTER_API_KEY")
     if not token:
         return None
     return OpenAI(
-        base_url="https://router.huggingface.co/v1",
+        base_url="https://openrouter.ai/api/v1",
         api_key=token,
     )
 
 
 def transcribe_audio(audio_bytes: bytes, language: str = "zh") -> str:
-    """
-    Transcribe audio bytes using Hugging Face Inference Providers (Whisper).
-    Returns the recognized text or an error message starting with "ERROR:".
-    """
-    client = get_hf_client()
+    client = get_client()
     if client is None:
-        return "ERROR: 未设置 HF_TOKEN，无法使用语音识别。"
+        return "ERROR: 未设置 OPENROUTER_API_KEY，无法使用语音识别。"
 
     tmp_path = None
     try:
@@ -32,7 +28,7 @@ def transcribe_audio(audio_bytes: bytes, language: str = "zh") -> str:
             transcript = client.audio.transcriptions.create(
                 model="openai/whisper-large-v3",
                 file=audio_file,
-                language=language if language in ("zh", "en", "yue") else None,
+                language=language if language in ("zh", "en") else "zh",
             )
         text = transcript.text.strip()
         return text or "（未能识别到语音，请重试）"
@@ -47,4 +43,4 @@ def transcribe_audio(audio_bytes: bytes, language: str = "zh") -> str:
 
 
 def is_sensevoice_ready() -> bool:
-    return get_hf_client() is not None
+    return get_client() is not None
