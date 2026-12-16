@@ -1,4 +1,4 @@
-"""Voice input using OpenRouter (Whisper)."""
+"""Voice input using OpenRouter."""
 import os
 import tempfile
 from openai import OpenAI
@@ -11,7 +11,6 @@ def get_client():
         base_url="https://openrouter.ai/api/v1",
         api_key=token,
     )
-
 
 def transcribe_audio(audio_bytes: bytes, language: str = "zh") -> str:
     client = get_client()
@@ -40,7 +39,6 @@ def transcribe_audio(audio_bytes: bytes, language: str = "zh") -> str:
                 os.unlink(tmp_path)
             except Exception:
                 pass
-
 
 def is_sensevoice_ready() -> bool:
     return get_client() is not None
